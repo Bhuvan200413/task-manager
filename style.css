@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f8;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #218838;
+}
+
+.filter {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.filter button {
+  margin: 0 5px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+#taskList {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.task {
+  background: #f9f9f9;
+  padding: 1rem;
+  margin-bottom: 10px;
+  border-left: 6px solid #007bff;
+  border-radius: 5px;
+  position: relative;
+}
+
+.task.completed {
+  border-left-color: #28a745;
+  text-decoration: line-through;
+}
+
+.task button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
